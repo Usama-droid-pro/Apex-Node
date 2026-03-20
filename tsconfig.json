@@ -1,0 +1,77 @@
+{
+    "compilerOptions": {
+        "target": "ES2022",
+        "module": "CommonJS",
+        "lib": [
+            "ES2022"
+        ],
+        "outDir": "./dist",
+        "rootDir": "./src",
+        "strict": true,
+        "esModuleInterop": true,
+        "skipLibCheck": true,
+        "forceConsistentCasingInFileNames": true,
+        "resolveJsonModule": true,
+        "declaration": true,
+        "declarationMap": true,
+        "sourceMap": true,
+        "moduleResolution": "node",
+        "allowSyntheticDefaultImports": true,
+        "experimentalDecorators": true,
+        "emitDecoratorMetadata": true,
+        "noImplicitAny": true,
+        "noImplicitReturns": true,
+        "noUnusedLocals": true,
+        "noUnusedParameters": true,
+        "strictNullChecks": true,
+        "strictPropertyInitialization": true,
+        "baseUrl": ".",
+        "paths": {
+            "@/*": [
+                "src/*"
+            ],
+            "@config/*": [
+                "src/config/*"
+            ],
+            "@modules/*": [
+                "src/modules/*"
+            ],
+            "@middlewares/*": [
+                "src/middlewares/*"
+            ],
+            "@common/*": [
+                "src/common/*"
+            ],
+            "@utils/*": [
+                "src/utils/*"
+            ],
+            "@database/*": [
+                "src/database/*"
+            ],
+            "@loaders/*": [
+                "src/loaders/*"
+            ],
+            "@logger/*": [
+                "src/logger/*"
+            ],
+            "@emails/*": [
+                "src/emails/*"
+            ],
+            "@jobs/*": [
+                "src/jobs/*"
+            ],
+            "@queues/*": [
+                "src/queues/*"
+            ]
+        }
+    },
+    "include": [
+        "src/**/*"
+    ],
+    "exclude": [
+        "node_modules",
+        "dist",
+        "**/*.test.ts",
+        "**/*.spec.ts"
+    ]
+}

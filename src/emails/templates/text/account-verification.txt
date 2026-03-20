@@ -1,0 +1,16 @@
+Verify Your Email Address
+=========================
+
+Thank you for signing up!
+
+Please click the link below to verify your email address and activate your account:
+
+{{ verificationUrl }}
+
+This link will expire in {{ expiresIn }}.
+
+If you didn't create an account, you can safely ignore this email.
+
+---
+This email was sent by Your App.
+If you have any questions, please contact our support team.

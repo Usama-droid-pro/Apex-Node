@@ -1,0 +1,146 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+// ==============================================================================
+// PRISMA ADAPTER - INDEPENDENT & REMOVABLE
+// ==============================================================================
+// This Prisma schema is completely independent from Mongoose.
+// To remove Prisma and use only MongoDB:
+// 1. Delete this file and the prisma folder
+// 2. Delete src/database/prisma folder
+// 3. Remove @prisma/client and prisma from package.json
+// ==============================================================================
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+// ==============================================================================
+// USER MODEL
+// ==============================================================================
+model User {
+  id                       String    @id @default(uuid())
+  email                    String    @unique
+  password                 String?
+  firstName                String?   @map("first_name")
+  lastName                 String?   @map("last_name")
+  isEmailVerified          Boolean   @default(false) @map("is_email_verified")
+  isActive                 Boolean   @default(true) @map("is_active")
+  oauthProvider            String?   @map("oauth_provider")
+  oauthId                  String?   @map("oauth_id")
+  lastLoginAt              DateTime? @map("last_login_at")
+  emailVerificationToken   String?   @map("email_verification_token")
+  emailVerificationExpires DateTime? @map("email_verification_expires")
+  passwordResetToken       String?   @map("password_reset_token")
+  passwordResetExpires     DateTime? @map("password_reset_expires")
+  createdAt                DateTime  @default(now()) @map("created_at")
+  updatedAt                DateTime  @updatedAt @map("updated_at")
+
+  // Relations
+  roles         UserRole[]
+  refreshTokens RefreshToken[]
+
+  @@unique([oauthProvider, oauthId])
+  @@index([email])
+  @@index([emailVerificationToken])
+  @@index([passwordResetToken])
+  @@map("users")
+}
+
+// ==============================================================================
+// ROLE MODEL
+// ==============================================================================
+model Role {
+  id          String   @id @default(uuid())
+  name        String   @unique
+  description String?
+  isDefault   Boolean  @default(false) @map("is_default")
+  isSystem    Boolean  @default(false) @map("is_system")
+  createdAt   DateTime @default(now()) @map("created_at")
+  updatedAt   DateTime @updatedAt @map("updated_at")
+
+  // Relations
+  users       UserRole[]
+  permissions RolePermission[]
+
+  @@index([name])
+  @@map("roles")
+}
+
+// ==============================================================================
+// PERMISSION MODEL
+// ==============================================================================
+model Permission {
+  id          String   @id @default(uuid())
+  name        String   @unique
+  resource    String
+  action      String
+  description String?
+  createdAt   DateTime @default(now()) @map("created_at")
+  updatedAt   DateTime @updatedAt @map("updated_at")
+
+  // Relations
+  roles RolePermission[]
+
+  @@unique([resource, action])
+  @@index([name])
+  @@map("permissions")
+}
+
+// ==============================================================================
+// USER-ROLE JUNCTION TABLE
+// ==============================================================================
+model UserRole {
+  userId    String   @map("user_id")
+  roleId    String   @map("role_id")
+  createdAt DateTime @default(now()) @map("created_at")
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+  role Role @relation(fields: [roleId], references: [id], onDelete: Cascade)
+
+  @@id([userId, roleId])
+  @@map("user_roles")
+}
+
+// ==============================================================================
+// ROLE-PERMISSION JUNCTION TABLE
+// ==============================================================================
+model RolePermission {
+  roleId       String   @map("role_id")
+  permissionId String   @map("permission_id")
+  createdAt    DateTime @default(now()) @map("created_at")
+
+  role       Role       @relation(fields: [roleId], references: [id], onDelete: Cascade)
+  permission Permission @relation(fields: [permissionId], references: [id], onDelete: Cascade)
+
+  @@id([roleId, permissionId])
+  @@map("role_permissions")
+}
+
+// ==============================================================================
+// REFRESH TOKEN MODEL
+// ==============================================================================
+model RefreshToken {
+  id        String   @id @default(uuid())
+  token     String   @unique
+  userId    String   @map("user_id")
+  expiresAt DateTime @map("expires_at")
+  isRevoked Boolean  @default(false) @map("is_revoked")
+  userAgent String?  @map("user_agent")
+  ipAddress String?  @map("ip_address")
+  createdAt DateTime @default(now()) @map("created_at")
+  updatedAt DateTime @updatedAt @map("updated_at")
+
+  // Relations
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([token])
+  @@index([userId])
+  @@index([expiresAt])
+  @@map("refresh_tokens")
+}

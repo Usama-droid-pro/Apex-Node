@@ -1,0 +1,13 @@
+Your Verification Code
+======================
+
+Use the following code to verify your identity:
+
+{{ otp }}
+
+This code will expire in {{ expiresIn }}.
+
+Do not share this code with anyone.
+
+---
+If you didn't request this code, please ignore this email or contact support.
