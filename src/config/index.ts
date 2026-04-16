@@ -84,6 +84,10 @@ const envSchema = z.object({
     FRONTEND_URL: z.string().default('http://localhost:5173'),
     EMAIL_VERIFICATION_URL: z.string().default('http://localhost:5173/verify-email'),
     PASSWORD_RESET_URL: z.string().default('http://localhost:5173/reset-password'),
+
+    // AI
+    GEMINI_API_KEY: z.string().optional(),
+    DEEPSEEK_API_KEY: z.string().optional(),
 });
 
 /**
@@ -224,6 +228,16 @@ export const config = {
         url: env.FRONTEND_URL,
         emailVerificationUrl: env.EMAIL_VERIFICATION_URL,
         passwordResetUrl: env.PASSWORD_RESET_URL,
+    },
+
+    // AI
+    ai: {
+        gemini: {
+            apiKey: env.GEMINI_API_KEY,
+        },
+        deepseek: {
+            apiKey: env.DEEPSEEK_API_KEY,
+        },
     },
 } as const;
 

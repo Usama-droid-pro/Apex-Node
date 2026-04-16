@@ -1,0 +1,222 @@
+[
+  {
+    "id": "1sg1gud",
+    "title": "New moderators needed - comment on this post to volunteer to become a moderator of this community.",
+    "content": "Hello everyone - this community is in need of a few new mods, and you can use the comments on this post to let us know why you\u2019d like to be a mod here. \n\nPriority is given to redditors who have past activity in this community or other communities with related topics. It\u2019s okay if you don\u2019t have previous mod experience.  Our goal, when possible, is to add a group of moderators so you can work together to build the community. \n\nPlease use at least 3 sentences to explain why you\u2019d like to be a mod and share what moderation experience you have (if any).  \n\nIf you are interested in learning more about being a moderator on Reddit, please visit [redditforcommunity.com](https://redditforcommunity.com/). This [guide](https://redditforcommunity.com/ultimate-guide-to-joining-a-mod-team-on-reddit) to joining a mod team is a helpful resource.  \n\nComments from those making repeated asks to adopt communities or that are off topic will be removed.",
+    "url": "https://www.reddit.com/r/SaaS/comments/1sg1gud/new_moderators_needed_comment_on_this_post_to/",
+    "subreddit": "SaaS",
+    "created_utc": 1775673442.0,
+    "score": 30,
+    "num_comments": 98,
+    "author": "ModCodeofConduct"
+  },
+  {
+    "id": "1sg1gcm",
+    "title": "Building SaaS is easy compared to distribution",
+    "content": "We\u2019ve been working with some SaaS tools and it\u2019s crazy how growth really depends on how users will act. like even if the tool is good (and some of them are really solid) those small businesses could just have no idea how to use it. We\u2019ve had situations happen where they just weren\u2019t consistent with ther updating listings or didn\u2019t reply to reviews. What did they expect to happen I don\u2019t know.\n\n\n\nMy friends company used getpin which makes it easier (they handle the operational mess, make things more automated) but even with a tool those businesses need to get into the habit of updating their content. And they don\u2019t\u2026 and then put their blame elsewhere when the product doesn\u2019t perform\n\n\n\nHow does anyone deal with this lack of consistnecy?",
+    "url": "https://www.reddit.com/r/SaaS/comments/1sg1gcm/building_saas_is_easy_compared_to_distribution/",
+    "subreddit": "SaaS",
+    "created_utc": 1775673413.0,
+    "score": 82,
+    "num_comments": 157,
+    "author": "Hamesloth"
+  },
+  {
+    "id": "1sg10my",
+    "title": "Crack your Reddit marketing and GEO",
+    "content": "",
+    "url": "https://www.reddit.com/r/SaaS/comments/1sg10my/crack_your_reddit_marketing_and_geo/",
+    "subreddit": "SaaS",
+    "created_utc": 1775672471.0,
+    "score": 8,
+    "num_comments": 18,
+    "author": "Scary-Alternative-81"
+  },
+  {
+    "id": "1sg0uzf",
+    "title": "How long do you spend overthinking on edge cases?",
+    "content": "I launched today. **Finally!** Here are the edge cases a few weeks ago felt like must-haves that ended up really not that important in no particular order of embarrassment:\n\n* Whether a PPTX would render correctly on a 2019 MacBook running an older version of Keynote\n* Whether the sitemap\u00a0`<lastmod>`\u00a0dates were tied to actual content changes or just deploy dates\n* Whether trailing slashes on URLs would cause indexing issues (I have SEO background which doesn't help in overthinking these, lol)\n* Whether the free plan should be 3 presentations or 10\n* Will users burn the AI API credits\n* Whether the brand name sounded too much like existing tools\n\nNone of this helped ship the MVP faster, but all of it felt critical at the time.\n\nLaunched\u00a0[Slidee](https://slidee.ai/)\u00a0today, TL;DR it generetes slides with AI but has extreme focus on accuracy and real illustrations - I would personally use Wikipedia and other similar sites as sources, felt like most presentation tools ignored that part - I need to be sure it uses a good source and real images when needed. (p.s. I used Albert Einstein as the benchmark for slides, some funny results in the AI slop-slides).  \n  \nHappy to go live and have somewhere to rant about.",
+    "url": "https://www.reddit.com/r/SaaS/comments/1sg0uzf/how_long_do_you_spend_overthinking_on_edge_cases/",
+    "subreddit": "SaaS",
+    "created_utc": 1775672136.0,
+    "score": 16,
+    "num_comments": 51,
+    "author": "Ok_Wheel_106"
+  },
+  {
+    "id": "1sg0sl2",
+    "title": "Is a lot of pushback actually a signal?",
+    "content": "I've been building an AI hiring platform for the past few months. Last week I started posting about it on Reddit.\nThe responses were brutal.\n\"AI interviews are a scam.\"\n\"This is just a cost cutting measure.\"\n\"It'll never replace human judgement.\"\nHonestly it demotivated me. I almost didn't launch.\n\nBut then something interesting happened.\nBetween the criticism, a few people said things like:\n\"The fair chance for every candidate angle stands out. Hiring processes are inconsistent depending on who's screening. If your system standardises that it's a strong value prop.\"\nAnother person pointed out a genuinely sharp distinction between screening and evaluation that made me rethink how I was describing the product entirely.\n\nAnd then outside of Reddit - a dental staffing agency owner in the US saw a rough demo on a local setup, signed up the same day, and asked for a full demo call. No landing page. No domain. Just a Facebook post.\n\nSo I kept building.\nThis week AwesomeHires went accepting waiting list at awesomehires.com - end to end AI hiring from job description to voice interview report, fully automated soon to use. \nEvery candidate evaluated on the same competency framework. No gut feelings. No inconsistency. Just a fair shot for everyone.\n\nSince launching I've done demos for three people. All three were speechless by the end. Not politely impressed - genuinely stunned that something like this exists and works end to end. That reaction tells me more than any market research ever could.\n\nThe pushback didn't mean the idea was wrong. It meant I was posting in the wrong rooms to the wrong people.\n\nThe critics were candidates and HR professionals whose identity is tied to human hiring. Fair enough.\n\nThe buyers were hiring managers drowning in CVs who said \"where was this six months ago.\"\nIf you're building something and getting pushback - ask yourself who's pushing back and why. It might be the best signal you're onto something real.",
+    "url": "https://www.reddit.com/r/SaaS/comments/1sg0sl2/is_a_lot_of_pushback_actually_a_signal/",
+    "subreddit": "SaaS",
+    "created_utc": 1775671982.0,
+    "score": 19,
+    "num_comments": 49,
+    "author": "VinayDevaraja"
+  },
+  {
+    "id": "1sg0pad",
+    "title": "AI recruiting assistants vs. ATS automation: which actually moves the needle on hiring speed?",
+    "content": "There\u2019s a lot of confusion around these categories, so I tried to lay them out based on what I\u2019ve seen in research and in recruiter communities.\n\nATS automation (things built into systems like Greenhouse, Lever, iCIMS)\nThis is usually for teams that already have a defined process but want to cut down on manual work. Moving candidates through stages faster, triggering emails automatically, reducing the amount of admin recruiters have to do. The main limitation is that you\u2019re still working within whatever your ATS can support.\n\nStandalone AI recruiting assistants (tools like Paradox or Findem)\nThese typically sit at certain points in the funnel. They can engage candidates, handle scheduling, and surface information before a recruiter reviews someone. They\u2019re usually faster to roll out, but they tend to solve more specific problems rather than changing the whole process.\n\nAgent-based recruiting platforms (Carv, HireEZ)\nThis is a newer category that gets mixed in with the others a lot. Instead of sitting inside the ATS or helping with one step, the focus is more on where the hiring process breaks down across teams and stages, and trying to automate parts of that coordination. They usually take more work to implement, but they\u2019re trying to tackle a different kind of problem.\n\nEnd of the day, it just comes down to what the bottleneck is. \n\nTeams slowed down by internal coordination often get a lot of mileage just improving their ATS automation.\nAI assistants are great but when dealing with sheer volume, the agentic approach of handing off a task to an agent and being able to focus on other process areas is a huge time saver in the long run, though from what Ive seen, these can take a bit to setup. \n\nWhere does your team usually lose the most time in the hiring process?",
+    "url": "https://www.reddit.com/r/SaaS/comments/1sg0pad/ai_recruiting_assistants_vs_ats_automation_which/",
+    "subreddit": "SaaS",
+    "created_utc": 1775671790.0,
+    "score": 16,
+    "num_comments": 26,
+    "author": "SwterThanShuga_"
+  },
+  {
+    "id": "1sg0ov6",
+    "title": "What does good documentation actually mean in 2026?",
+    "content": "Feels like \u201cgood documentation\u201d used to just mean clear, thorough guides, but now it\u2019s less obvious. Tools like [Docusaurus](https://docusaurus.io) and [Mintlify](https://www.mintlify.com) (I love Mintlify) make it easy to get out clean, structured docs, but my question is what belongs in them. Some companies stick with text, while others mix in video or interactive walkthroughs.\n\nFor me, bad or missing docs are a huge turn-off. I\u2019ll skim docs for simple tasks, but as soon as something gets even slightly complex, I personally would like to see the setup in action.\n\nHow are you guys balancing clarity and engagement while keeping users up to date? I\u2019ve been exploring this while building [Demomatic](https://demomatic.tech), less as a docs tool, more as a way to generate consistent walkthrough-style demos that can integrate into documentation sites. It\u2019s about making it easier to show rather than just explain and helping them quickly understand new features.",
+    "url": "https://www.reddit.com/r/SaaS/comments/1sg0ov6/what_does_good_documentation_actually_mean_in_2026/",
+    "subreddit": "SaaS",
+    "created_utc": 1775671764.0,
+    "score": 19,
+    "num_comments": 18,
+    "author": "No_Coconut6120"
+  },
+  {
+    "id": "1sg0isg",
+    "title": "Looking forward to acquiring or investing in serious AI SAAS companies in the B2B space.",
+    "content": "We are an India and USA-based tech company exploring investment and acquisition opportunities to support serious AI SAAS companies in the B2B space, not only in monetary terms but also to guide them through the initial phase.",
+    "url": "https://www.reddit.com/r/SaaS/comments/1sg0isg/looking_forward_to_acquiring_or_investing_in/",
+    "subreddit": "SaaS",
+    "created_utc": 1775671404.0,
+    "score": 7,
+    "num_comments": 20,
+    "author": "Equivalent-Pain9236"
+  },
+  {
+    "id": "1sg0ia5",
+    "title": "how i got my first 10 paying users without spending a dime on ads",
+    "content": "most people think you need a massive launch or a big ad budget to get started.\n\ni found out the hard way that doesn't really work when you're at zero.\n\nfor my first 10 customers, i basically just lived on reddit and x.\n\ni didn't post links or spam.\n\ni just looked for people complaining about the specific problem i was solving.\n\nwhen i found someone, i'd reach out and offer to help them for free at first.\n\ni'd get them on a quick call, show them how the tool worked, and listen to their feedback.\n\nonce they saw it actually solved their problem, asking them to pay was easy.\n\nit's slow and it doesn't scale, but it's the only way to get those first few people who actually care.\n\nstop worrying about automation and just talk to humans one by one.\n\nit's boring work but it's what actually moves the needle.",
+    "url": "https://www.reddit.com/r/SaaS/comments/1sg0ia5/how_i_got_my_first_10_paying_users_without/",
+    "subreddit": "SaaS",
+    "created_utc": 1775671374.0,
+    "score": 85,
+    "num_comments": 89,
+    "author": "farhadnawab"
+  },
+  {
+    "id": "1sg0dd7",
+    "title": "I spent $228/month routing website visitors into LinkedIn campaigns. It generates $22,000/month in pipeline.",
+    "content": "Here's exactly how it works.\n\nWe connected RB2B to identify anonymous visitors on the SalesRobot website. RB2B tells us who visited + their LinkedIn profile.\n\nThose profiles get enriched through Clay, then auto enrolled into LinkedIn outreach campaigns via SalesRobot across 5 SDR accounts simultaneously.\n\n* About 1,000 net new leads per account per month.\u00a0\n* 16% average reply rate from cold strangers.\n* $22,000/month in pipeline.\u00a0\n* $228/month in tool costs.\n\nWe built this because we kept losing deals to people who said to us that they didn\u2019t know we existed until someone else told them.\n\nNow they find us before we find them.\n\nThe hard part of doing this was trusting that website visitors were worth pursuing at all, because it felt too indirect.\n\nTurns out the people who visit your website and leave without signing up are the warmest leads you're not talking to.\n\nThis is the tool stack if anyone wants it:\n\nRB2B \u2192 Clay \u2192 SalesRobot\n\nTotal setup time: takes just one afternoon.\n\nHappy to share the exact Clay enrichment template we use if this is useful \ud83d\ude42",
+    "url": "https://www.reddit.com/r/SaaS/comments/1sg0dd7/i_spent_228month_routing_website_visitors_into/",
+    "subreddit": "SaaS",
+    "created_utc": 1775671088.0,
+    "score": 46,
+    "num_comments": 66,
+    "author": "Capable_Document3744"
+  },
+  {
+    "id": "1sg0af6",
+    "title": "Lean Startup is right about almost everything. The one place it quietly breaks is the place that kills your SaaS.",
+    "content": "Build, measure, learn is still the best playbook anyone has written for early-stage software. I've used it on 30+ client builds and I'd use it again tomorrow. This isn't a takedown. It's one specific way I keep watching it fail, on teams that did everything else right.\n\nLean rests on a quiet assumption: that changing your mind costs about the same in month four as it did in month two. In old-school SaaS that was basically true. The code was thin. The database was simple. A pivot was annoying but cheap.\n\nAI SaaS doesn't behave that way. Pivots get more expensive every week, and the cost shows up in three places lean never had to think about.\n\nThe first is your data. The moment a model sits inside your product, every week of real use builds up something valuable. The prompts people actually send. The answers they kept. The ones they quietly fixed. That pile is the only reason the product gets smarter month over month. Pivot the use case and the pile is suddenly junk. You're not just rewriting features. You're throwing away the one thing that was teaching the product to be good.\n\nThe second is everything your product is plugged into. A real SaaS isn't one app. It's quietly wired to Gmail, Stripe, Slack, a customer's CRM, a vector database, background jobs, and rate limits from every API you touch. Each of those was set up for one specific workflow. Change the workflow and half of them have to be redone. I've watched a \"two-week pivot\" turn into a nine-week rebuild because nobody added up the plumbing first.\n\nThe third is the one I find most interesting, and it's the one lean was never built to catch. When an AI product is wrong in a way that hurts the user, they don't complain. They close the tab and tell two people in a Slack you'll never see. By the time your dashboard notices the drop, the people you wanted to learn from are already gone. The next group walks in and meets a product that already has a bad reputation they didn't get from you.\n\nFair pushback, since I know it's coming. One: this is just bad lean, and a real team would've tested the workflow with a manual MVP before wiring up integrations. True. Two: it's an architecture problem, and if your pivots are this painful your code is too tightly coupled. Also true, and the smarter objection. Three, and this is the one I expect the loudest: Claude Code and the rest of the agentic coding tools have made rewriting cheap, so who cares about pivot cost anymore. I use these tools every day. They are genuinely incredible for the code layer. The honest answer is that they cut the part of the pivot that was already the cheapest. Rewriting a service was never the bottleneck. The bottleneck is the data you can't regenerate, the integrations you have to renegotiate with real third parties, and the users whose trust you already spent. None of those get faster because your IDE got smarter. Four, the sharpest: telling founders to lock in the user and the failure modes upfront sounds a lot like the planning lean was invented to kill. I don't have a clean answer for that, and I'd be suspicious of anyone who claimed they did.\n\nThe loop is still the right loop. It just runs on ground that punishes lateness in ways the original book didn't have to deal with. Some calls that used to be cheap to delay aren't cheap anymore.\n\nIf you've pivoted an AI product in the last year, what did the pivot actually cost you that no framework warned you about?",
+    "url": "https://www.reddit.com/r/SaaS/comments/1sg0af6/lean_startup_is_right_about_almost_everything_the/",
+    "subreddit": "SaaS",
+    "created_utc": 1775670915.0,
+    "score": 3,
+    "num_comments": 16,
+    "author": "Warm-Reaction-456"
+  },
+  {
+    "id": "1sg09re",
+    "title": "What was your first channel for SaaS marketing that actually worked?",
+    "content": "I launched a small SaaS recently and did everything \u201cby the book\u201d: landing page; analytics; some paid traffic. Result: basically zero. Then I tried something different.\n\nInstead of pushing traffic, I just started reading Reddit threads where people were already struggling with the problem I\u2019m trying to solve. Same patterns kept showing up. So I replied. No pitch. Just helped.\n\nOne detailed reply ... one conversation ... first real user. The shift for me was simple: ads interrupt but conversations convert.\n\nWhen someone is already mid-problem, your product doesn\u2019t feel like marketing ... it feels like a solution. \n\nWhat was your first channel for SaaS that actually worked?",
+    "url": "https://www.reddit.com/r/SaaS/comments/1sg09re/what_was_your_first_channel_for_saas_marketing/",
+    "subreddit": "SaaS",
+    "created_utc": 1775670875.0,
+    "score": 75,
+    "num_comments": 212,
+    "author": "PleasantLow670"
+  },
+  {
+    "id": "1sg08xa",
+    "title": "Most users ghosted, but one just closed a $1,700 deal on my free tier.",
+    "content": "Like every early stage founder, I\u2019ve been obsessively refreshing my dashboard lately.\n\nI recently launched a lightweight Instagram automation app (it basically auto-replies to comments and DMs so creators and businesses don't let warm leads slip away). Over the last few days, I was super excited to see a handful of new users sign up.\n\nBut then reality hit, most of the people who created an account didn't even start using it, just total ghost town. And out of the few who actually set it up, absolutely nobody was pulling out their credit card, everyone was just sitting comfortably on my free tier, which gives you 100 free automations to test the waters (and hopefully convert).\n\nBut then I noticed one specific user!\n\nUnlike the others, he was actually putting the tool to work as I watched his usage tick up in the database...10, 30, and then he hit 65 automations.\n\nToday, he reached out to me- he wanted to say thanks because one of those 65 automated DM sequences caught a lead at the exact right second, and he ended up closing a $1,700 client.\n\nHe hasn't paid me a single cent yet(he still has about 13 free automations left on his account)\n\nIt\u2019s such a funny, bittersweet feeling, on one hand, my MRR from him is exactly $0.  \nOn the other hand, someone just made $1,700 using a piece of software I built, it completely validates the core reason I built this app.\n\nNow, I'm just sitting here, watching his usage get closer to that 100-automation limit, crossing my fingers and really hoping he understands the ROI and finally hits that \"Upgrade\" button. \ud83d\ude05\n\nJust wanted to share this little rollercoaster moment.  \nBeing a solo founder is wild, keep building it going guys!",
+    "url": "https://www.reddit.com/r/SaaS/comments/1sg08xa/most_users_ghosted_but_one_just_closed_a_1700/",
+    "subreddit": "SaaS",
+    "created_utc": 1775670823.0,
+    "score": 23,
+    "num_comments": 43,
+    "author": "xViperAttack"
+  },
+  {
+    "id": "1sg08ub",
+    "title": "I built an AI-powered CRM that handles calls, emails, lead generation and automations; looking for feedback (free upgrades for testers)",
+    "content": "Hey everyone,\n\nI\u2019ve been building Galcode CRM; a modern CRM designed for sales teams, founders, agencies, and SMBs that want everything in one place without the heavy setup.\n\nThe idea is simple: manage leads, contacts, deals, calls, emails, and automations from one dashboard, while AI helps with the repetitive work.\n\nYou can connect Gmail and Google Calendar, generate leads, automate follow-ups, create custom fields and pipelines, and even use AI call agents and AI email workflows.\n\nWhat it does:\n\n\\\\- AI call agents for inbound and outbound sales / support calls\n\n\\\\- Gmail and Google Workspace sync for inbox + calendar\n\n\\\\- AI-powered email replies and conversation suggestions\n\n\\\\- lead generation tools with business search and enrichment\n\n\\\\- custom fields for any workflow or sales process\n\n\\\\- deal stages, pipelines, contacts, accounts, and task automation\n\n\\\\- workflow automations for follow-ups, reminders, lead routing, and scoring\n\n\\\\- KPI dashboard, activity tracking, and reporting\n\n\\\\- multi-tenant CRM architecture for teams and companies\n\n\\\\- modern fast UI with mobile-friendly workflow support\n\nI\u2019m currently looking for real feedback from CRM users, sales teams, and founders.\n\nWould love honest thoughts on:\n\n\\\\- what\u2019s missing\n\n\\\\- what you\u2019d actually use daily\n\n\\\\- what feels clunky\n\n\\\\- what would make you switch from your current CRM\n\nHappy to give out free upgrade plans / premium access to early testers in exchange for honest feedback.\n\nWould really appreciate your thoughts.",
+    "url": "https://www.reddit.com/r/SaaS/comments/1sg08ub/i_built_an_aipowered_crm_that_handles_calls/",
+    "subreddit": "SaaS",
+    "created_utc": 1775670818.0,
+    "score": 6,
+    "num_comments": 34,
+    "author": "RG171987"
+  },
+  {
+    "id": "1sg08j8",
+    "title": "Need a little help to continue something I started \ud83d\ude4f",
+    "content": "Hey everyone,\nI usually don\u2019t post like this, but I\u2019m in a situation where I could really use some support.\nI\u2019m a 20-year-old student from India. My father is a taxi driver, and like most parents, he wants me to focus on getting a stable job. I understand that, but for the past few months I\u2019ve been trying to build something of my own. Right now, I\u2019ve reached a point where I can\u2019t continue it properly because I\u2019m running short on money for basic things like servers and maintenance.\nIf anyone is in a position to help, even a small contribution would genuinely mean a lot to me.\nUPI: ratheeyug@ybl\nI\u2019m not here to promote anything aggressively \u2014 just wanted to share what I\u2019ve been working on, because it\u2019s something I truly believe in.\nI\u2019ve been building an app called UniConfess, focused on giving students a space where they can express themselves freely without fear of judgment.\nSome things I\u2019ve been working on:\n\ud83d\udd12 Anonymous posting so people can share honestly\n\ud83d\udcac Anonymous chat where two people can talk without revealing identity\n\ud83c\udfd8\ufe0f Anonymous clubs/communities based on interests (college life, coding, relationships, etc.)\n\ud83d\uded2 Anonymous marketplace for students to buy/sell things within their college\n\ud83d\udee1\ufe0f Basic moderation to reduce toxicity\nThe whole idea is to create a space where people don\u2019t feel judged or pressured \u2014 especially in college environments where reputation matters a lot.\nI\u2019ve built most of this on my own, and I just want a fair chance to take it a little further before giving up on it.\nEven if you can\u2019t contribute, I\u2019d really appreciate an upvote or any advice.\nThank you for reading \ud83d\ude4f",
+    "url": "https://www.reddit.com/r/SaaS/comments/1sg08j8/need_a_little_help_to_continue_something_i_started/",
+    "subreddit": "SaaS",
+    "created_utc": 1775670800.0,
+    "score": 3,
+    "num_comments": 6,
+    "author": "UniqueProfessional81"
+  },
+  {
+    "id": "1sfzquh",
+    "title": "Sell me your Saas in one sentence!",
+    "content": "go =)",
+    "url": "https://www.reddit.com/r/SaaS/comments/1sfzquh/sell_me_your_saas_in_one_sentence/",
+    "subreddit": "SaaS",
+    "created_utc": 1775669761.0,
+    "score": 209,
+    "num_comments": 602,
+    "author": "KapiteinBalzak"
+  },
+  {
+    "id": "1sfzpc9",
+    "title": "What\u2019s Annoying You Right Now?",
+    "content": "If you could pay for a tool to remove one annoying part of your daily work, what would it be?\n\nCurious what problems are actually worth solving.",
+    "url": "https://www.reddit.com/r/SaaS/comments/1sfzpc9/whats_annoying_you_right_now/",
+    "subreddit": "SaaS",
+    "created_utc": 1775669671.0,
+    "score": 6,
+    "num_comments": 14,
+    "author": "Subject-Road-184"
+  },
+  {
+    "id": "1sfzjah",
+    "title": "Built a vertical AI SaaS for doctors. Scribe is the wedge \u2014 post-discharge care OS is the expansion. Looking for feedback on sequencing.",
+    "content": "Product: AI medical scribe for Indian-language consultations. Records audio \u2192 separates doctor/patient voice \u2192 transcribes in Indic language \u2192       \n\n  generates English SOAP notes. Working prototype.\n\n\n\n  ICP: Private clinic doctors and mid-size hospitals in India.\n\n\n\n  Wedge \u2192 Expansion thesis:\n\n\n\n  Scribe solves an acute daily pain (2\u20133hrs of documentation/day). Gets us into the workflow. But the transcript we generate is a goldmine.\n\n\n\n  Post-discharge is where the real retention and expansion play is:\n\n  \\- Use consultation data to seed personalised AI follow-up via WhatsApp\n\n  \\- 620M MAUs, 98% open rate in India\n\n  \\- Chronic disease market: 101M diabetics, 315M hypertensives\n\n  \\- No structured post-discharge care loop exists for most Indian patients\n\n\n\n  Expansion modules in pipeline: post-discharge AI follow-up, pre-appointment triage, digital consent.\n\n\n\n  SaaS specifics:\n\n  \\- Pricing: \u20b9499\u2013999/doctor/month (scribe tier)\n\n  \\- Distribution: direct to private clinics first, then hospital groups\n\n  \\- Moat: Indic language models + ABHA patient identity integration\n\n\n\n  What I'm trying to figure out:\n\n  \\- How early is too early to pitch the platform vision vs. just the scribe?\n\n  \\- Anyone built multi-product SaaS in a regulated vertical \u2014 how did you handle the expansion sequencing?\n\n  \\- Churn signals to watch for in medical SaaS?",
+    "url": "https://www.reddit.com/r/SaaS/comments/1sfzjah/built_a_vertical_ai_saas_for_doctors_scribe_is/",
+    "subreddit": "SaaS",
+    "created_utc": 1775669312.0,
+    "score": 2,
+    "num_comments": 11,
+    "author": "Ok-Zucchini-3498"
+  },
+  {
+    "id": "1sfziw3",
+    "title": "For those of you who have built B2B products or services",
+    "content": "What was the biggest challenge you faced along the way?\n\nIt could be acquiring your first customers, fully understanding the problem, selling, closing long sales cycles, or adapting the product.\n\nAnd something else I\u2019m curious about: Did you go straight into B2B from the start, or did you get there after trying other things?",
+    "url": "https://www.reddit.com/r/SaaS/comments/1sfziw3/for_those_of_you_who_have_built_b2b_products_or/",
+    "subreddit": "SaaS",
+    "created_utc": 1775669288.0,
+    "score": 15,
+    "num_comments": 31,
+    "author": "DangerousAttorney173"
+  },
+  {
+    "id": "1sfzcd3",
+    "title": "Built for NL users: import bank CSV/Excel/CAMT.053 \u2192 categories \u2192 dashboards + CBS benchmarks",
+    "content": "",
+    "url": "https://www.reddit.com/r/SaaS/comments/1sfzcd3/built_for_nl_users_import_bank_csvexcelcamt053/",
+    "subreddit": "SaaS",
+    "created_utc": 1775668898.0,
+    "score": 2,
+    "num_comments": 0,
+    "author": "Gh0stbustrr"
+  }
+]

@@ -1,0 +1,4 @@
+seleniumbase
+pydantic
+python-dotenv
+beautifulsoup4

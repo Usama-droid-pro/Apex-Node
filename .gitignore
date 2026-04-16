@@ -39,3 +39,10 @@ prisma/*.db-journal
 *.tmp
 *.temp
 .cache/
+
+# Python
+scraper/venv/
+scraper/__pycache__/
+*.pyc
+*.pyo
+*.lock

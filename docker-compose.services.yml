@@ -30,23 +30,6 @@ services:
       retries: 5
       start_period: 10s
 
-  # Redis Cache & Queue
-  redis:
-    image: redis:7-alpine
-    container_name: template-redis
-    restart: unless-stopped
-    ports:
-      - "6379:6379"
-    volumes:
-      - redis-data:/data
-    command: redis-server --appendonly yes
-    healthcheck:
-      test: ["CMD", "redis-cli", "ping"]
-      interval: 10s
-      timeout: 5s
-      retries: 5
-      start_period: 5s
-
   # MongoDB Admin UI (optional)
   mongo-express:
     image: mongo-express:latest
@@ -64,21 +47,5 @@ services:
     profiles:
       - tools
 
-  # Redis Commander (optional)
-  redis-commander:
-    image: rediscommander/redis-commander:latest
-    container_name: template-redis-commander
-    restart: unless-stopped
-    ports:
-      - "8082:8081"
-    environment:
-      - REDIS_HOSTS=local:redis:6379
-    depends_on:
-      redis:
-        condition: service_healthy
-    profiles:
-      - tools
-
 volumes:
   mongo-data:
-  redis-data:

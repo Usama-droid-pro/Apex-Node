@@ -84,7 +84,14 @@ check_prerequisites() {
     fi
 
     if ! docker info &> /dev/null 2>&1; then
-        log_error "Docker is not running. Please start Docker Desktop."
+        # Check if we are using a remote database (Atlas)
+        if [[ $(grep "MONGODB_URI=" "$PROJECT_ROOT/.env") == *"mongodb+srv://"* ]]; then
+            log_warn "Docker is not running, but a remote MongoDB Atlas URL was detected."
+            log_info "Skipping local database startup..."
+            IS_REMOTE_DB=true
+            return 0
+        fi
+        log_error "Docker is not running. Please start Docker Desktop or use a remote MONGODB_URI in .env."
         exit 1
     fi
 
@@ -111,13 +118,14 @@ check_prerequisites() {
 # Start services
 # --------------------------------------------------------------------------
 start_services() {
+    if [ "$IS_REMOTE_DB" = true ]; then return 0; fi
     log_header "🐳 Starting Docker Services"
 
     if [ "$WITH_TOOLS" = true ]; then
-        log_step "Starting MongoDB + Redis + Admin Tools..."
+        log_step "Starting MongoDB + Admin Tools..."
         docker compose -f "$COMPOSE_FILE" --profile tools up -d
     else
-        log_step "Starting MongoDB + Redis..."
+        log_step "Starting MongoDB..."
         docker compose -f "$COMPOSE_FILE" up -d
     fi
 
@@ -128,6 +136,7 @@ start_services() {
 # Wait for services to be healthy
 # --------------------------------------------------------------------------
 wait_for_services() {
+    if [ "$IS_REMOTE_DB" = true ]; then return 0; fi
     log_header "⏳ Waiting for Services to be Ready"
 
     # Wait for MongoDB
@@ -142,22 +151,6 @@ wait_for_services() {
         retries=$((retries + 1))
         if [ $retries -eq $max_retries ]; then
             log_error "MongoDB failed to start after ${max_retries}s"
-            exit 1
-        fi
-        sleep 1
-    done
-
-    # Wait for Redis
-    log_step "Waiting for Redis..."
-    retries=0
-    while [ $retries -lt $max_retries ]; do
-        if docker exec template-redis redis-cli ping 2>/dev/null | grep -q "PONG"; then
-            log_success "Redis is ready"
-            break
-        fi
-        retries=$((retries + 1))
-        if [ $retries -eq $max_retries ]; then
-            log_error "Redis failed to start after ${max_retries}s"
             exit 1
         fi
         sleep 1
@@ -183,28 +176,12 @@ show_status() {
         echo -e "  MongoDB             ${RED}27017      ○ Stopped${NC}"
     fi
 
-    # Redis
-    if docker exec template-redis redis-cli ping 2>/dev/null | grep -q "PONG"; then
-        echo -e "  Redis               ${GREEN}6379       ● Running${NC}"
-    else
-        echo -e "  Redis               ${RED}6379       ○ Stopped${NC}"
-    fi
-
     # Mongo Express
     if [ "$WITH_TOOLS" = true ] || docker ps --format '{{.Names}}' 2>/dev/null | grep -q "template-mongo-express"; then
         if docker ps --format '{{.Names}}' 2>/dev/null | grep -q "template-mongo-express"; then
             echo -e "  Mongo Express       ${GREEN}8081       ● Running${NC}"
         else
             echo -e "  Mongo Express       ${RED}8081       ○ Stopped${NC}"
-        fi
-    fi
-
-    # Redis Commander
-    if [ "$WITH_TOOLS" = true ] || docker ps --format '{{.Names}}' 2>/dev/null | grep -q "template-redis-commander"; then
-        if docker ps --format '{{.Names}}' 2>/dev/null | grep -q "template-redis-commander"; then
-            echo -e "  Redis Commander     ${GREEN}8082       ● Running${NC}"
-        else
-            echo -e "  Redis Commander     ${RED}8082       ○ Stopped${NC}"
         fi
     fi
 
@@ -224,7 +201,6 @@ start_app() {
     echo -e "  ${GREEN}Health:${NC}           http://localhost:3000/health"
     if [ "$WITH_TOOLS" = true ]; then
         echo -e "  ${GREEN}Mongo Express:${NC}    http://localhost:8081"
-        echo -e "  ${GREEN}Redis Commander:${NC}  http://localhost:8082"
     fi
     echo ""
     echo -e "  ${YELLOW}Press Ctrl+C to stop the app (services keep running)${NC}"

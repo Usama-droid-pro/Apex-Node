@@ -67,7 +67,7 @@
     },
     "include": [
         "src/**/*"
-    ],
+, "LLM-Services"    ],
     "exclude": [
         "node_modules",
         "dist",
